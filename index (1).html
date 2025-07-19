@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfólio Criativo - Seu Nome</title>
+  <style>
+    body { font-family: 'Segoe UI', sans-serif; margin: 0; padding: 0; background: #f4f4f4; color: #333; }
+    header { background: linear-gradient(135deg, #111, #333); color: #fff; padding: 60px 20px; text-align: center; }
+    header h1 { font-size: 2.5rem; margin-bottom: 10px; }
+    header p { font-size: 1.2rem; }
+    section { padding: 40px 20px; max-width: 1100px; margin: auto; }
+    h2 { text-align: center; margin-bottom: 30px; }
+    .services, .portfolio, .diferenciais, .testimonials { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); }
+    .card { background: #fff; padding: 20px; border-radius: 12px; box-shadow: 0 0 15px rgba(0,0,0,0.1); }
+    footer { background: #111; color: #fff; text-align: center; padding: 20px; }
+    .contact, .cta { text-align: center; margin-top: 40px; }
+    a.btn, input[type=submit] { background: #25D366; color: white; padding: 12px 20px; text-decoration: none; border-radius: 8px; border: none; font-size: 1rem; cursor: pointer; }
+    a.btn:hover, input[type=submit]:hover { background: #1ebc57; }
+    audio { width: 100%; margin-top: 10px; }
+    input, textarea { width: 90%; padding: 10px; margin: 8px 0; border-radius: 6px; border: 1px solid #ccc; }
+    .about p, .cta p { max-width: 800px; margin: 0 auto 20px; font-size: 1.1rem; line-height: 1.6; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Olá, eu sou [Seu Nome]</h1>
+    <p>Locutor | Designer Gráfico | Editor de Imagens</p>
+  </header>
+
+  <section class="about">
+    <h2>Sobre Mim</h2>
+    <p>Sou um criativo apaixonado por transformar ideias em imagens, sons e emoções. Com experiência em locução profissional, design gráfico e edição de imagens, ajudo marcas e pessoas a se comunicarem de forma marcante e profissional.</p>
+  </section>
+
+  <section>
+    <h2>Serviços</h2>
+    <div class="services">
+      <div class="card">
+        <h3>🎙️ Locução Profissional</h3>
+        <p>Gravações com voz clara, profissional e envolvente para vídeos, comerciais, institucionais e muito mais.</p>
+      </div>
+      <div class="card">
+        <h3>🎨 Design Gráfico</h3>
+        <p>Criação de flyers, capas, posts e materiais visuais impactantes para redes sociais e marketing.</p>
+      </div>
+      <div class="card">
+        <h3>🖼️ Edição de Imagens</h3>
+        <p>Retoques, manipulações criativas, restauração e ajustes visuais de imagens para qualquer finalidade.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Portfólio</h2>
+    <div class="portfolio">
+      <div class="card">
+        <img src="https://via.placeholder.com/300x200" alt="Exemplo de Flyer" style="width:100%; border-radius: 8px;">
+        <p>Flyer promocional criado para campanha digital.</p>
+      </div>
+      <div class="card">
+        <p><strong>Locução Comercial</strong></p>
+        <audio controls>
+          <source src="seu-audio.mp3" type="audio/mpeg">
+          Seu navegador não suporta áudio.
+        </audio>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Diferenciais</h2>
+    <div class="diferenciais">
+      <div class="card"><h4>🎯 Foco no Resultado</h4><p>Criação com estratégia para gerar engajamento e conversão.</p></div>
+      <div class="card"><h4>⚡ Entrega Rápida</h4><p>Respeito aos prazos e agilidade na entrega dos projetos.</p></div>
+      <div class="card"><h4>📞 Suporte Direto</h4><p>Contato fácil e direto via WhatsApp ou e-mail.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Depoimentos</h2>
+    <div class="testimonials">
+      <div class="card"><p>“Excelente trabalho de locução! Deu vida ao meu vídeo institucional.” – Cliente A</p></div>
+      <div class="card"><p>“Os designs ficaram incríveis, com ótima identidade visual!” – Cliente B</p></div>
+    </div>
+  </section>
+
+  <section class="contact">
+    <h2>Solicite seu Orçamento</h2>
+    <a class="btn" href="https://wa.me/55SEUNUMERO" target="_blank">Falar no WhatsApp</a>
+    <form action="mailto:seu@email.com" method="POST" enctype="text/plain">
+      <p><input type="text" name="nome" placeholder="Seu nome" required></p>
+      <p><input type="email" name="email" placeholder="Seu email" required></p>
+      <p><textarea name="mensagem" rows="5" placeholder="Pedido ou orçamento"></textarea></p>
+      <p><input type="submit" value="Enviar Pedido"></p>
+    </form>
+  </section>
+
+  <section class="cta">
+    <h2>Vamos Criar Algo Incrível Juntos?</h2>
+    <p>Entre em contato e transforme sua ideia em um projeto visual e sonoro inesquecível!</p>
+    <a class="btn" href="https://wa.me/55SEUNUMERO" target="_blank">Iniciar Conversa</a>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 - [Seu Nome] | Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>
